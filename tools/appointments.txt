@@ -1,0 +1,3 @@
+270112|10:00|11:00|Dentist
+270115|14:00|16:00|Linear algebra revision
+270120|18:30|20:30|Dinner with friends
